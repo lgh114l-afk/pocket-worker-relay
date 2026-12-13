@@ -4,7 +4,7 @@ import { sessionRoute, submitAction, turnAvailable } from "./direct-control.js";
 
 const jobPath = /^\/jobs\/([^/]+)(?:\/(cancel|actions|approve|answer))?$/;
 export const prefix = "pwd1.";
-const perMinute = 12, requestsPerDay = 600, jobsPerDay = 10, callsPerDay = 40;
+const perMinute = 12, requestsPerDay = 60000, jobsPerDay = 1000, callsPerDay = 40;
 const periods = new Map([["1h",3600000],["24h",DAY],["manual",null]]);
 const iso = n => new Date(n).toISOString();
 
